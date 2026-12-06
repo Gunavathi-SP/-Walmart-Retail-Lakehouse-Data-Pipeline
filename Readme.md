@@ -1,27 +1,10 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<img src="https://demolab.com" alt="Typing SVG" />
+# 🛒 Walmart Retail Lakehouse Data Engineering Pipeline
 
-<!-- Dynamic Hero Banner Image -->
-<img src="https://vercel.app" width="100%" alt="Walmart Lakehouse Banner" />
+**End-to-End Modern Data Engineering Platform built with Databricks, Delta Lake, dbt, Apache Airflow, AWS S3, PostgreSQL & Docker**
 
-<br/>
-
-<!-- Tech Stack Badges -->
-[![Databricks](https://shields.io)](https://databricks.com)
-[![dbt](https://shields.io)](https://getdbt.com)
-[![Apache Airflow](https://shields.io)](https://apache.org)
-[![AWS S3](https://shields.io)](https://amazon.com)
-[![PostgreSQL](https://shields.io)](https://postgresql.org)
-[![Docker](https://shields.io)](https://docker.com)
-[![Python](https://shields.io)](https://python.org)
-
-<br/>
-
-![Architecture](https://shields.io)
-![Modeling](https://shields.io)
-![Ingestion](https://shields.io)
+`Databricks` • `Delta Lake` • `dbt` • `Apache Airflow` • `AWS S3` • `PostgreSQL` • `Docker` • `Python`
 
 </div>
 
@@ -139,7 +122,7 @@ flowchart LR
 ## 📂 Repository Structure
 
 ```text
-walmart-retail-lakehouse-pipeline/
+-Walmart-Retail-Lakehouse-Data-Pipeline/
 ├── 📁 airflow/
 │   ├── 📁 dags/                  # Master Airflow DAGs (Databricks + dbt orchestration)
 │   └── 📄 Dockerfile             # Custom Airflow image with dbt & Databricks SDK
@@ -166,7 +149,7 @@ walmart-retail-lakehouse-pipeline/
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com
-cd walmart-retail-lakehouse-pipeline
+cd -Walmart-Retail-Lakehouse-Data-Pipeline
 ```
 
 ### 2. Configure Environment Variables
@@ -196,12 +179,7 @@ docker-compose up --build -d
 <div align="center">
 
 ### 👩‍💻 Built By **Gunavathi S P**
-*2x Databricks-Certified Data Engineer*
-
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub](https://shields.io)](https://github.com)
-
-<!-- Footer Banner -->
-<img src="https://vercel.app" width="100%" />
+*2x Databricks-Certified*
 
 </div>
+
